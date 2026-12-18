@@ -193,5 +193,18 @@
     "confidence": null,
     "reason": "Skipped by keyword screen: no monetary policy terms.",
     "evidence": ""
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "title": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
+    "speaker": "Bowman",
+    "date": "2026-11-25",
+    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "relevant": false,
+    "label": "not applicable",
+    "score": null,
+    "confidence": null,
+    "reason": "Skipped by keyword screen: no monetary policy terms.",
+    "evidence": ""
   }
 ]
